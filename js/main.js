@@ -300,8 +300,6 @@ function showVideoModal() {
     if (modal) {
         modal.classList.remove('hidden');
         document.body.style.overflow = 'hidden';
-        // 重置视频状态
-        resetVideoState();
     }
 }
 
@@ -310,60 +308,11 @@ function closeVideoModal() {
     if (modal) {
         modal.classList.add('hidden');
         document.body.style.overflow = 'auto';
-        // 暂停视频播放并重置状态
+        // 暂停视频播放
         const video = modal.querySelector('video');
         if (video) {
             video.pause();
-            video.currentTime = 0;
         }
-        resetVideoState();
-    }
-}
-
-// 重置视频状态
-function resetVideoState() {
-    const videoCover = document.getElementById('videoCover');
-    const video = document.getElementById('main-video');
-    const loading = document.getElementById('videoLoading');
-    
-    if (videoCover) videoCover.classList.remove('hidden');
-    if (video) video.classList.add('hidden');
-    if (loading) loading.classList.add('hidden');
-}
-
-// 开始播放视频
-function startVideo() {
-    const videoCover = document.getElementById('videoCover');
-    const video = document.getElementById('main-video');
-    const loading = document.getElementById('videoLoading');
-    
-    // 隐藏封面，显示加载状态
-    if (videoCover) videoCover.classList.add('hidden');
-    if (loading) loading.classList.remove('hidden');
-    
-    // 开始加载视频
-    if (video) {
-        video.load(); // 重新加载视频
-        
-        // 监听视频加载完成事件
-        video.addEventListener('canplay', function() {
-            if (loading) loading.classList.add('hidden');
-            video.classList.remove('hidden');
-            video.play().catch(function(error) {
-                console.error('视频播放失败:', error);
-                // 如果自动播放失败，仍然显示视频控件让用户手动播放
-                if (loading) loading.classList.add('hidden');
-                video.classList.remove('hidden');
-            });
-        }, { once: true });
-        
-        // 监听视频加载错误
-        video.addEventListener('error', function() {
-            console.error('视频加载失败');
-            if (loading) loading.classList.add('hidden');
-            // 显示错误信息或回到封面
-            resetVideoState();
-        }, { once: true });
     }
 }
 

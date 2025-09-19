@@ -57,7 +57,7 @@ class VideoStreamHandler(BaseHTTPRequestHandler):
         print(f"[调试] 文件是否存在: {os.path.exists(file_path)}")
         
         # 检查文件是否存在
-        if not os.path.exists(file_path):
+        if not os.path.exists(file_path) or not os.path.isfile(file_path):
             print(f"[404] 文件不存在: {file_path}")
             # 列出当前目录内容用于调试
             try:
@@ -69,12 +69,6 @@ class VideoStreamHandler(BaseHTTPRequestHandler):
             except Exception as e:
                 print(f"[调试] 无法列出目录内容: {e}")
             self.send_error(404, "File not found")
-            return
-            
-        # 检查是否为文件（而不是目录）
-        if not os.path.isfile(file_path):
-            print(f"[404] 路径不是文件: {file_path}")
-            self.send_error(404, "Not a file")
             return
         
         # 获取文件大小
