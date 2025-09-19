@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI米核</title>
+    <meta name="description" content="AI米核致力于构建高端AI社群，整合自研智能体平台与实用AI工作流，为用户提供从学习到应用的全周期AI解决方案。">
+    <link rel="icon" type="image/jpeg" href="images/mihe-logo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img src="images/mihe-logo.jpg" alt="米核AI" class="h-8 w-auto mr-2">
+                        <h1 class="text-2xl font-bold text-blue-600">米核AI</h1>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition duration-300">首页</a>
+                    <a href="community.html" class="text-gray-700 hover:text-blue-600 transition duration-300">AI社群</a>
+                   <!-- <a href="workflows.html" class="text-gray-700 hover:text-blue-600 transition duration-300">AI工作流</a> -->
+                  <!--  <a href="cases.html" class="text-gray-700 hover:text-blue-600 transition duration-300">用户案例</a> -->
+    
+                    <a href="https://www.miheai.com?share_id=14290" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300 inline-block text-center">
+                        立即加入
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button">
+                        <i class="fas fa-bars text-gray-700"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- 移动端菜单 -->
+        <div class="mobile-menu hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-blue-600">首页</a>
+                <a href="community.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">AI社群</a>
+                <a href="workflows.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">AI工作流</a>
+                <a href="https://www.miheai.com?share_id=14290" target="_blank" class="block w-full text-center bg-blue-600 text-white px-3 py-2 rounded-lg hover:bg-blue-700 transition duration-300">
+                    立即加入
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主页横幅 -->
+    <section id="home" class="pt-16 bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">
+                    AIGC冉冉-米核创始人
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    高端AI社群 · AI工作流
+                </p>
+                <p class="text-lg mb-12 max-w-3xl mx-auto opacity-80">
+                    构建专业AI社群，整合自研智能体平台与实用AI工作流，为您提供从学习到应用的全周期AI解决方案
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button onclick="showWechatQR()" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                        <i class="fas fa-users mr-2"></i>
+                        加入AI社群
+                    </button>
+                    <button onclick="showVideoModal()" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300 transform hover:scale-105">
+                        <i class="fas fa-play mr-2"></i>
+                        如何领取免费工作流？
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="wave-bottom"></div>
+    </section>
+
+    <!-- 核心价值点 -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    为什么选择米核AI？
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    我们致力于为AI爱好者和专业人士提供最优质的学习环境和实用工具
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-8 rounded-xl bg-gradient-to-br from-blue-50 to-indigo-50 hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">高端AI社群</h3>
+                    <p class="text-gray-600">
+                        汇聚行业专家与AI爱好者，提供高质量内容分享、直播答疑和深度交流机会
+                    </p>
+                </div>
+                <div class="text-center p-8 rounded-xl bg-gradient-to-br from-purple-50 to-pink-50 hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-robot text-white text-2xl"></i>
+                    </div>
+                <p class="text-gray-600">
+                    丰富的AI应用视频案例，展示真实的使用场景和效果
+                </p>
+                </div>
+                <div class="text-center p-8 rounded-xl bg-gradient-to-br from-green-50 to-teal-50 hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-cogs text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">AI工作流</h3>
+                    <p class="text-gray-600">
+                        精选实用AI工作流模板，涵盖文案生成、图像优化、数据处理等多个领域
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">关于AIGC冉冉-米核</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    我们致力于构建最专业的AI社群生态，推动人工智能技术的普及与应用
+                </p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">我们的愿景</h3>
+                    <p class="text-gray-600 mb-6">
+                        随着AIGC技术的快速发展，我们看到了AI工具在各行各业的巨大潜力。AIGC冉冉应运而生，旨在为AI爱好者和专业人士提供一个高质量的学习交流平台。
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        我们不仅提供丰富的AI知识内容，更重要的是构建了完整的AI工具生态系统，包括精选AI工作流和丰富的视频案例，让每个人都能轻松掌握和应用AI技术。
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center p-4 bg-blue-50 rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600 counter" data-target="10000">4000+</div>
+                            <div class="text-sm text-gray-600">社群成员</div>
+                        </div>
+                        <div class="text-center p-4 bg-purple-50 rounded-lg">
+                            <div class="text-2xl font-bold text-purple-600 counter" data-target="500">300+</div>
+                            <div class="text-sm text-gray-600">AI工作流</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">核心团队</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-user text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">AIGC冉冉</h4>
+                                <p class="text-sm text-gray-600">AI技术专家&联合创始人</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-user text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">小米哥</h4>
+                                <p class="text-sm text-gray-600">米核学院院长</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-user text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">法叔</h4>
+                                <p class="text-sm text-gray-600">产品负责人</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI社群 -->
+    <section id="community" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">AI社群会员</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    加入我们的高端AI社群，获得专业指导、资源共享和深度交流机会
+                </p>
+            </div>
+            
+            <!-- 会员权益 -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-center text-gray-900 mb-8">会员专享权益</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-graduation-cap text-blue-600 text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">专业课程</h4>
+                        <p class="text-sm text-gray-600">系统性AI学习课程，从基础到进阶</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-video text-purple-600 text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">直播答疑</h4>
+                        <p class="text-sm text-gray-600">每周专家直播，实时解答疑问</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-download text-green-600 text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">资源下载</h4>
+                        <p class="text-sm text-gray-600">海量AI工作流模板免费下载</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-users text-orange-600 text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">社群交流</h4>
+                        <p class="text-sm text-gray-600">与行业专家和同行深度交流</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 定价方案 -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-center text-gray-900 mb-8">会员套餐</h3>
+                
+    
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- 米核AI社 -->
+                    <div class="bg-white rounded-2xl shadow-lg p-8 price-card hover:shadow-xl transition-all duration-300 cursor-pointer" onclick="showPackageDetail('mihe-society')">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-users text-white text-2xl"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">米核AI社会员</h4>
+                            <div class="text-3xl font-bold bg-gradient-to-r from-pink-500 to-red-500 bg-clip-text text-transparent mb-1">¥299</div>
+                            <div class="text-sm text-gray-600 mb-2">/3年</div>
+                            <div class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">早鸟价 ¥299/3年</div>
+                            
+                            <div class="text-left space-y-3 mb-8">
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">AI基础课程库（50+课程）</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">专属学习社群交流</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">AI工作流模板库（300+）</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">每周AI直播授课</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">在线答疑支持</span>
+                                </div>
+                            </div>
+                            
+                            <button class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 transition duration-300 transform hover:scale-105">
+                                了解详情
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 米核AI学院 -->
+                    <div class="bg-white rounded-2xl shadow-lg p-8 price-card featured hover:shadow-xl transition-all duration-300 cursor-pointer relative" onclick="showPackageDetail('ai-academy')">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                            <div class="bg-gradient-to-r from-orange-400 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">🔥 推荐</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-graduation-cap text-white text-2xl"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">米核AI学院合伙人</h4>
+                            <div class="text-3xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent mb-1">¥1999</div>
+                            <div class="text-sm text-gray-600 mb-2">/ 10年</div>
+                            <div class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">早鸟价 ¥1999/10年</div>
+                            
+                            <div class="text-left space-y-3 mb-8">
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">全部AI课程（200+课程）</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">多对1专属导师指导</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">项目实战和作品集</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">就业推荐和内推机会</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-check text-green-500 mr-3"></i>
+                                    <span class="text-gray-600">VIP专属服务</span>
+                                </div>
+                            </div>
+                            
+                            <button class="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition duration-300 transform hover:scale-105">
+                                立即支付
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+                 
+                 <!-- 限时优惠提示 -->
+                 <div class="text-center mt-8">
+                     <div class="bg-gradient-to-r from-yellow-100 to-orange-100 border border-yellow-300 rounded-lg p-4 inline-block">
+                         <p class="text-orange-800 font-semibold">🎉 限时早鸟优惠进行中！</p>
+                         <p class="text-orange-600 text-sm">前100名用户享受特价，仅剩 <span class="font-bold text-red-600">23</span> 个名额</p>
+                     </div>
+                 </div>
+            </div>
+
+            <!-- 加入流程 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <h3 class="text-2xl font-bold text-center text-gray-900 mb-8">加入流程</h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-white font-bold text-xl">1</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">选择套餐</h4>
+                        <p class="text-sm text-gray-600">根据需求选择合适的会员套餐</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-white font-bold text-xl">2</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">完成支付</h4>
+                        <p class="text-sm text-gray-600">支持微信、支付宝等多种支付方式</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-white font-bold text-xl">3</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">账户激活</h4>
+                        <p class="text-sm text-gray-600">联系冉冉给你交付流程，拉你进会员群</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-orange-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-white font-bold text-xl">4</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-900 mb-2">开始学习</h4>
+                        <p class="text-sm text-gray-600">立即享受所有会员权益</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">AIGC冉冉</h3>
+                    <p class="text-gray-400 mb-4">
+                        专业AI社群与智能体平台，助力您的AI学习与应用之路
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" onclick="showWechatQR(); return false;" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-weixin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-qq text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-weibo text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">服务内容</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#community" class="hover:text-white transition duration-300">AI社群</a></li>
+                        <li><a href="https://www.miheai.com/?share_id=14290#/workflow-center" target="_blank" class="hover:text-white transition duration-300">视频案例</a></li>
+
+                    </ul>
+                </div>
+ 
+                <div>
+                    <h4 class="font-semibold mb-4">联系方式</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-envelope mr-2"></i>346547774@qq.com</li>
+                        <li><i class="fas fa-phone mr-2"></i>19123442429</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>湖北省荆州市</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 AIGC冉冉. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 套餐详情弹窗 -->
+    <div id="packageModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl font-bold z-10">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- 支付弹窗 -->
+    <div id="paymentModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto relative">
+            <button onclick="closePaymentModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl font-bold z-10">&times;</button>
+            <div id="paymentContent"></div>
+        </div>
+    </div>
+
+    <!-- 微信二维码弹窗 -->
+    <div id="wechatModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full relative p-6">
+            <button onclick="closeWechatModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl font-bold z-10">&times;</button>
+            <div class="text-center">
+                <h3 class="text-xl font-bold text-gray-900 mb-4">扫码添加微信</h3>
+                <img src="images/wechat-yy.png" alt="微信二维码" class="w-64 h-64 mx-auto mb-4 border border-gray-200 rounded-lg">
+                <p class="text-gray-600 text-sm">扫描上方二维码添加冉冉微信</p>
+                <p class="text-gray-500 text-xs mt-2">备注"AI社群"获得更快回复</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 视频演示弹窗 -->
+    <div id="videoModal" class="fixed inset-0 bg-black bg-opacity-75 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-4xl w-full relative">
+            <button onclick="closeVideoModal()" class="absolute top-4 right-4 text-white bg-black bg-opacity-50 hover:bg-opacity-75 rounded-full w-10 h-10 flex items-center justify-center text-xl font-bold z-10">&times;</button>
+            <div class="p-6">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4 text-center">AI工作流演示视频</h3>
+                <div class="relative bg-gray-900 rounded-lg overflow-hidden" style="aspect-ratio: 16/9;">
+                    <!-- 视频播放器 -->
+                    <video id="demoVideo" class="w-full h-full" controls poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23f3f4f6'/%3E%3Cg transform='translate(400,225)'%3E%3Ccircle r='50' fill='%236366f1'/%3E%3Cpolygon points='-15,-20 -15,20 25,0' fill='white'/%3E%3C/g%3E%3Ctext x='400' y='300' text-anchor='middle' fill='%236b7280' font-family='Arial' font-size='24'%3E点击播放演示视频%3C/text%3E%3C/svg%3E">
+                        <source src="#" type="video/mp4">
+                        您的浏览器不支持视频播放。
+                    </video>
+                    <!-- 视频占位符内容 -->
+                    <div id="videoPlaceholder" class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-blue-600 to-purple-600 text-white">
+                        <div class="text-center">
+                            <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-play text-3xl"></i>
+                            </div>
+                            <h4 class="text-xl font-semibold mb-2">AI工作流演示</h4>
+                            <p class="text-blue-100 mb-4">了解如何使用我们的AI工具提升工作效率</p>
+                            <button onclick="playDemoVideo()" class="bg-white text-blue-600 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition duration-300">
+                                开始播放
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-4 text-center">
+                    <p class="text-gray-600">观看完整演示，了解AI工作流的强大功能</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 显示套餐详情弹窗
+        function showPackageDetail(packageType) {
+            const modal = document.getElementById('packageModal');
+            const content = document.getElementById('modalContent');
+            
+            if (packageType === 'mihe-society') {
+                content.innerHTML = `<img src="images/299.jpg" alt="米核AI社详情" class="w-full h-auto">`;
+            } else if (packageType === 'ai-academy') {
+                content.innerHTML = `<img src="images/a1.jpg" alt="米核AI学院支付" class="w-full h-auto">`;
+            }
+            
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // 显示支付弹窗
+        function showPaymentModal(packageType) {
+            const modal = document.getElementById('paymentModal');
+            const content = document.getElementById('paymentContent');
+            
+            if (packageType === 'ai-academy') {
+                content.innerHTML = `<img src="images/a1.jpg" alt="米核AI学院支付" class="w-full h-auto">`;
+            }
+            
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // 关闭套餐详情弹窗
+        function closeModal() {
+            const modal = document.getElementById('packageModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // 关闭支付弹窗
+        function closePaymentModal() {
+            const modal = document.getElementById('paymentModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // 显示微信二维码弹窗
+        function showWechatQR() {
+            const modal = document.getElementById('wechatModal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // 关闭微信二维码弹窗
+        function closeWechatModal() {
+            const modal = document.getElementById('wechatModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // 显示视频演示弹窗
+        function showVideoModal() {
+            const modal = document.getElementById('videoModal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // 关闭视频演示弹窗
+        function closeVideoModal() {
+            const modal = document.getElementById('videoModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+            // 暂停视频播放
+            const video = document.getElementById('demoVideo');
+            video.pause();
+            // 显示占位符
+            document.getElementById('videoPlaceholder').style.display = 'flex';
+        }
+
+        // 播放演示视频
+        function playDemoVideo() {
+            // 隐藏占位符
+            document.getElementById('videoPlaceholder').style.display = 'none';
+            // 设置视频源并播放
+            const video = document.getElementById('demoVideo');
+            video.src = 'videos/demo-video.mp4';
+            video.load(); // 重新加载视频
+            video.play().catch(function(error) {
+                console.log('视频播放失败:', error);
+                alert('视频加载失败，请检查视频文件是否存在。');
+                // 如果播放失败，重新显示占位符
+                document.getElementById('videoPlaceholder').style.display = 'flex';
+            });
+        }
+
+        // 点击弹窗外部关闭
+        document.getElementById('packageModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        document.getElementById('paymentModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closePaymentModal();
+            }
+        });
+
+        document.getElementById('wechatModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeWechatModal();
+            }
+        });
+
+        document.getElementById('videoModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeVideoModal();
+            }
+        });
+
+        // ESC键关闭弹窗
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+                closePaymentModal();
+                closeWechatModal();
+                closeVideoModal();
+            }
+        });
+    </script>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>

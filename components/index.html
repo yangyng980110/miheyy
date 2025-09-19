@@ -1,0 +1,1148 @@
+
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Extracted UI Components</title>
+                <style>
+                    body { font-family: Arial, sans-serif; max-width: 1200px; margin: 0 auto; padding: 20px; }
+                    .component { margin-bottom: 40px; border: 1px solid #ddd; border-radius: 5px; overflow: hidden; }
+                    .component-header { background: #f5f5f5; padding: 10px 15px; border-bottom: 1px solid #ddd; }
+                    .component-content { padding: 15px; }
+                    .component-code { background: #f8f8f8; padding: 15px; border-top: 1px solid #ddd; white-space: pre-wrap; overflow-x: auto; }
+                    h1, h2 { color: #333; }
+                    pre { margin: 0; }
+                </style>
+            </head>
+            <body>
+                <h1>Extracted UI Components</h1>
+                <p>The following components were extracted from the website.</p>
+            <h2>Navigation Components</h2>
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Navigation 1</strong>
+                                </div>
+                                <div class="component-content">
+                                    <nav class="bg-white shadow-lg fixed w-full z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between h-16">
+<div class="flex items-center">
+<div class="flex-shrink-0 flex items-center">
+<img alt="米核AI" class="h-8 w-auto mr-2" src="images/mihe-logo.jpg"/>
+<h1 class="text-2xl font-bold text-blue-600">米核AI</h1>
+</div>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-gray-700 hover:text-blue-600 transition duration-300" href="#home">首页</a>
+<a class="text-gray-700 hover:text-blue-600 transition duration-300" href="community.html">AI社群</a>
+<!-- <a href="workflows.html" class="text-gray-700 hover:text-blue-600 transition duration-300">AI工作流</a> -->
+<!--  <a href="cases.html" class="text-gray-700 hover:text-blue-600 transition duration-300">用户案例</a> -->
+<a class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300 inline-block text-center" href="https://www.miheai.com?share_id=14290" target="_blank">
+                        立即加入
+                    </a>
+</div>
+<div class="md:hidden flex items-center">
+<button class="mobile-menu-button">
+<i class="fas fa-bars text-gray-700"></i>
+</button>
+</div>
+</div>
+</div>
+<!-- 移动端菜单 -->
+<div class="mobile-menu hidden md:hidden">
+<div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="#home">首页</a>
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="community.html">AI社群</a>
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="workflows.html">AI工作流</a>
+<a class="block w-full text-center bg-blue-600 text-white px-3 py-2 rounded-lg hover:bg-blue-700 transition duration-300" href="https://www.miheai.com?share_id=14290" target="_blank">
+                    立即加入
+                </a>
+</div>
+</div>
+</nav>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;nav class=&quot;bg-white shadow-lg fixed w-full z-50&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+&lt;div class=&quot;flex justify-between h-16&quot;&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;div class=&quot;flex-shrink-0 flex items-center&quot;&gt;
+&lt;img alt=&quot;米核AI&quot; class=&quot;h-8 w-auto mr-2&quot; src=&quot;images/mihe-logo.jpg&quot;/&gt;
+&lt;h1 class=&quot;text-2xl font-bold text-blue-600&quot;&gt;米核AI&lt;/h1&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;hidden md:flex items-center space-x-8&quot;&gt;
+&lt;a class=&quot;text-gray-700 hover:text-blue-600 transition duration-300&quot; href=&quot;#home&quot;&gt;首页&lt;/a&gt;
+&lt;a class=&quot;text-gray-700 hover:text-blue-600 transition duration-300&quot; href=&quot;community.html&quot;&gt;AI社群&lt;/a&gt;
+&lt;!-- &lt;a href=&quot;workflows.html&quot; class=&quot;text-gray-700 hover:text-blue-600 transition duration-300&quot;&gt;AI工作流&lt;/a&gt; --&gt;
+&lt;!--  &lt;a href=&quot;cases.html&quot; class=&quot;text-gray-700 hover:text-blue-600 transition duration-300&quot;&gt;用户案例&lt;/a&gt; --&gt;
+&lt;a class=&quot;bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300 inline-block text-center&quot; href=&quot;https://www.miheai.com?share_id=14290&quot; target=&quot;_blank&quot;&gt;
+                        立即加入
+                    &lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;md:hidden flex items-center&quot;&gt;
+&lt;button class=&quot;mobile-menu-button&quot;&gt;
+&lt;i class=&quot;fas fa-bars text-gray-700&quot;&gt;&lt;/i&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 移动端菜单 --&gt;
+&lt;div class=&quot;mobile-menu hidden md:hidden&quot;&gt;
+&lt;div class=&quot;px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg&quot;&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;#home&quot;&gt;首页&lt;/a&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;community.html&quot;&gt;AI社群&lt;/a&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;workflows.html&quot;&gt;AI工作流&lt;/a&gt;
+&lt;a class=&quot;block w-full text-center bg-blue-600 text-white px-3 py-2 rounded-lg hover:bg-blue-700 transition duration-300&quot; href=&quot;https://www.miheai.com?share_id=14290&quot; target=&quot;_blank&quot;&gt;
+                    立即加入
+                &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/nav&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Navigation 2</strong>
+                                </div>
+                                <div class="component-content">
+                                    <button class="mobile-menu-button">
+<i class="fas fa-bars text-gray-700"></i>
+</button>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;button class=&quot;mobile-menu-button&quot;&gt;
+&lt;i class=&quot;fas fa-bars text-gray-700&quot;&gt;&lt;/i&gt;
+&lt;/button&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Navigation 3</strong>
+                                </div>
+                                <div class="component-content">
+                                    <div class="mobile-menu hidden md:hidden">
+<div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="#home">首页</a>
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="community.html">AI社群</a>
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="workflows.html">AI工作流</a>
+<a class="block w-full text-center bg-blue-600 text-white px-3 py-2 rounded-lg hover:bg-blue-700 transition duration-300" href="https://www.miheai.com?share_id=14290" target="_blank">
+                    立即加入
+                </a>
+</div>
+</div>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;div class=&quot;mobile-menu hidden md:hidden&quot;&gt;
+&lt;div class=&quot;px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg&quot;&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;#home&quot;&gt;首页&lt;/a&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;community.html&quot;&gt;AI社群&lt;/a&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;workflows.html&quot;&gt;AI工作流&lt;/a&gt;
+&lt;a class=&quot;block w-full text-center bg-blue-600 text-white px-3 py-2 rounded-lg hover:bg-blue-700 transition duration-300&quot; href=&quot;https://www.miheai.com?share_id=14290&quot; target=&quot;_blank&quot;&gt;
+                    立即加入
+                &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre>
+                                </div>
+                            </div>
+                            <h2>Footer Components</h2>
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Footer 1</strong>
+                                </div>
+                                <div class="component-content">
+                                    <footer class="bg-gray-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-xl font-bold mb-4">AIGC冉冉</h3>
+<p class="text-gray-400 mb-4">
+                        专业AI社群与智能体平台，助力您的AI学习与应用之路
+                    </p>
+<div class="flex space-x-4">
+<a class="text-gray-400 hover:text-white transition duration-300" href="#" onclick="showWechatQR(); return false;">
+<i class="fab fa-weixin text-xl"></i>
+</a>
+<a class="text-gray-400 hover:text-white transition duration-300" href="#">
+<i class="fab fa-qq text-xl"></i>
+</a>
+<a class="text-gray-400 hover:text-white transition duration-300" href="#">
+<i class="fab fa-weibo text-xl"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-semibold mb-4">服务内容</h4>
+<ul class="space-y-2 text-gray-400">
+<li><a class="hover:text-white transition duration-300" href="#community">AI社群</a></li>
+<li><a class="hover:text-white transition duration-300" href="https://www.miheai.com/?share_id=14290#/workflow-center" target="_blank">视频案例</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-4">联系方式</h4>
+<ul class="space-y-2 text-gray-400">
+<li><i class="fas fa-envelope mr-2"></i>346547774@qq.com</li>
+<li><i class="fas fa-phone mr-2"></i>19123442429</li>
+<li><i class="fas fa-map-marker-alt mr-2"></i>湖北省荆州市</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+<p>© 2025 AIGC冉冉. 保留所有权利.</p>
+</div>
+</div>
+</footer>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;footer class=&quot;bg-gray-900 text-white py-12&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+&lt;div class=&quot;grid grid-cols-1 md:grid-cols-4 gap-8&quot;&gt;
+&lt;div&gt;
+&lt;h3 class=&quot;text-xl font-bold mb-4&quot;&gt;AIGC冉冉&lt;/h3&gt;
+&lt;p class=&quot;text-gray-400 mb-4&quot;&gt;
+                        专业AI社群与智能体平台，助力您的AI学习与应用之路
+                    &lt;/p&gt;
+&lt;div class=&quot;flex space-x-4&quot;&gt;
+&lt;a class=&quot;text-gray-400 hover:text-white transition duration-300&quot; href=&quot;#&quot; onclick=&quot;showWechatQR(); return false;&quot;&gt;
+&lt;i class=&quot;fab fa-weixin text-xl&quot;&gt;&lt;/i&gt;
+&lt;/a&gt;
+&lt;a class=&quot;text-gray-400 hover:text-white transition duration-300&quot; href=&quot;#&quot;&gt;
+&lt;i class=&quot;fab fa-qq text-xl&quot;&gt;&lt;/i&gt;
+&lt;/a&gt;
+&lt;a class=&quot;text-gray-400 hover:text-white transition duration-300&quot; href=&quot;#&quot;&gt;
+&lt;i class=&quot;fab fa-weibo text-xl&quot;&gt;&lt;/i&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;h4 class=&quot;font-semibold mb-4&quot;&gt;服务内容&lt;/h4&gt;
+&lt;ul class=&quot;space-y-2 text-gray-400&quot;&gt;
+&lt;li&gt;&lt;a class=&quot;hover:text-white transition duration-300&quot; href=&quot;#community&quot;&gt;AI社群&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;hover:text-white transition duration-300&quot; href=&quot;https://www.miheai.com/?share_id=14290#/workflow-center&quot; target=&quot;_blank&quot;&gt;视频案例&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;h4 class=&quot;font-semibold mb-4&quot;&gt;联系方式&lt;/h4&gt;
+&lt;ul class=&quot;space-y-2 text-gray-400&quot;&gt;
+&lt;li&gt;&lt;i class=&quot;fas fa-envelope mr-2&quot;&gt;&lt;/i&gt;346547774@qq.com&lt;/li&gt;
+&lt;li&gt;&lt;i class=&quot;fas fa-phone mr-2&quot;&gt;&lt;/i&gt;19123442429&lt;/li&gt;
+&lt;li&gt;&lt;i class=&quot;fas fa-map-marker-alt mr-2&quot;&gt;&lt;/i&gt;湖北省荆州市&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;border-t border-gray-800 mt-8 pt-8 text-center text-gray-400&quot;&gt;
+&lt;p&gt;© 2025 AIGC冉冉. 保留所有权利.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/footer&gt;</pre>
+                                </div>
+                            </div>
+                            <h2>Card Components</h2>
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Card 1</strong>
+                                </div>
+                                <div class="component-content">
+                                    <div class="bg-white rounded-2xl shadow-lg p-8 price-card hover:shadow-xl transition-all duration-300 cursor-pointer" onclick="showPackageDetail('mihe-society')">
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-users text-white text-2xl"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 mb-2">米核AI社会员</h4>
+<div class="text-3xl font-bold bg-gradient-to-r from-pink-500 to-red-500 bg-clip-text text-transparent mb-1">¥299</div>
+<div class="text-sm text-gray-600 mb-2">/3年</div>
+<div class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">早鸟价 ¥299/3年</div>
+<div class="text-left space-y-3 mb-8">
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">AI基础课程库（50+课程）</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">专属学习社群交流</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">AI工作流模板库（300+）</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">每周AI直播授课</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">在线答疑支持</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 transition duration-300 transform hover:scale-105">
+                                了解详情
+                            </button>
+</div>
+</div>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;div class=&quot;bg-white rounded-2xl shadow-lg p-8 price-card hover:shadow-xl transition-all duration-300 cursor-pointer&quot; onclick=&quot;showPackageDetail(&#x27;mihe-society&#x27;)&quot;&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;i class=&quot;fas fa-users text-white text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;text-xl font-bold text-gray-900 mb-2&quot;&gt;米核AI社会员&lt;/h4&gt;
+&lt;div class=&quot;text-3xl font-bold bg-gradient-to-r from-pink-500 to-red-500 bg-clip-text text-transparent mb-1&quot;&gt;¥299&lt;/div&gt;
+&lt;div class=&quot;text-sm text-gray-600 mb-2&quot;&gt;/3年&lt;/div&gt;
+&lt;div class=&quot;bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-semibold mb-6&quot;&gt;早鸟价 ¥299/3年&lt;/div&gt;
+&lt;div class=&quot;text-left space-y-3 mb-8&quot;&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;AI基础课程库（50+课程）&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;专属学习社群交流&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;AI工作流模板库（300+）&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;每周AI直播授课&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;在线答疑支持&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;button class=&quot;w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 transition duration-300 transform hover:scale-105&quot;&gt;
+                                了解详情
+                            &lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Card 2</strong>
+                                </div>
+                                <div class="component-content">
+                                    <div class="bg-white rounded-2xl shadow-lg p-8 price-card featured hover:shadow-xl transition-all duration-300 cursor-pointer relative" onclick="showPackageDetail('ai-academy')">
+<div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+<div class="bg-gradient-to-r from-orange-400 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">🔥 推荐</div>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-graduation-cap text-white text-2xl"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 mb-2">米核AI学院合伙人</h4>
+<div class="text-3xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent mb-1">¥1999</div>
+<div class="text-sm text-gray-600 mb-2">/ 10年</div>
+<div class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">早鸟价 ¥1999/10年</div>
+<div class="text-left space-y-3 mb-8">
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">全部AI课程（200+课程）</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">多对1专属导师指导</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">项目实战和作品集</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">就业推荐和内推机会</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">VIP专属服务</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition duration-300 transform hover:scale-105">
+                                立即支付
+                            </button>
+</div>
+</div>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;div class=&quot;bg-white rounded-2xl shadow-lg p-8 price-card featured hover:shadow-xl transition-all duration-300 cursor-pointer relative&quot; onclick=&quot;showPackageDetail(&#x27;ai-academy&#x27;)&quot;&gt;
+&lt;div class=&quot;absolute -top-4 left-1/2 transform -translate-x-1/2&quot;&gt;
+&lt;div class=&quot;bg-gradient-to-r from-orange-400 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg&quot;&gt;🔥 推荐&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;i class=&quot;fas fa-graduation-cap text-white text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;text-xl font-bold text-gray-900 mb-2&quot;&gt;米核AI学院合伙人&lt;/h4&gt;
+&lt;div class=&quot;text-3xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent mb-1&quot;&gt;¥1999&lt;/div&gt;
+&lt;div class=&quot;text-sm text-gray-600 mb-2&quot;&gt;/ 10年&lt;/div&gt;
+&lt;div class=&quot;bg-green-100 text-green-600 px-3 py-1 rounded-full text-xs font-semibold mb-6&quot;&gt;早鸟价 ¥1999/10年&lt;/div&gt;
+&lt;div class=&quot;text-left space-y-3 mb-8&quot;&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;全部AI课程（200+课程）&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;多对1专属导师指导&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;项目实战和作品集&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;就业推荐和内推机会&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;VIP专属服务&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;button class=&quot;w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition duration-300 transform hover:scale-105&quot;&gt;
+                                立即支付
+                            &lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre>
+                                </div>
+                            </div>
+                            <h2>Form Components</h2>
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Form 1</strong>
+                                </div>
+                                <div class="component-content">
+                                    <button class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 transform hover:scale-105" onclick="showWechatQR()">
+<i class="fas fa-users mr-2"></i>
+                        加入AI社群
+                    </button>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;button class=&quot;bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 transform hover:scale-105&quot; onclick=&quot;showWechatQR()&quot;&gt;
+&lt;i class=&quot;fas fa-users mr-2&quot;&gt;&lt;/i&gt;
+                        加入AI社群
+                    &lt;/button&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Form 2</strong>
+                                </div>
+                                <div class="component-content">
+                                    <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300 transform hover:scale-105" onclick="showVideoModal()">
+<i class="fas fa-play mr-2"></i>
+                        如何领取免费工作流？
+                    </button>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;button class=&quot;border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300 transform hover:scale-105&quot; onclick=&quot;showVideoModal()&quot;&gt;
+&lt;i class=&quot;fas fa-play mr-2&quot;&gt;&lt;/i&gt;
+                        如何领取免费工作流？
+                    &lt;/button&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Form 3</strong>
+                                </div>
+                                <div class="component-content">
+                                    <button class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 transition duration-300 transform hover:scale-105">
+                                了解详情
+                            </button>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;button class=&quot;w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 transition duration-300 transform hover:scale-105&quot;&gt;
+                                了解详情
+                            &lt;/button&gt;</pre>
+                                </div>
+                            </div>
+                            <h2>Section Components</h2>
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Section 1</strong>
+                                </div>
+                                <div class="component-content">
+                                    <section class="pt-16 bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 text-white" id="home">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+<div class="text-center">
+<h1 class="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">
+                    AIGC冉冉-米核创始人
+                </h1>
+<p class="text-xl md:text-2xl mb-8 opacity-90">
+                    高端AI社群 · AI工作流
+                </p>
+<p class="text-lg mb-12 max-w-3xl mx-auto opacity-80">
+                    构建专业AI社群，整合自研智能体平台与实用AI工作流，为您提供从学习到应用的全周期AI解决方案
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 transform hover:scale-105" onclick="showWechatQR()">
+<i class="fas fa-users mr-2"></i>
+                        加入AI社群
+                    </button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300 transform hover:scale-105" onclick="showVideoModal()">
+<i class="fas fa-play mr-2"></i>
+                        如何领取免费工作流？
+                    </button>
+</div>
+</div>
+</div>
+<div class="wave-bottom"></div>
+</section>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;section class=&quot;pt-16 bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 text-white&quot; id=&quot;home&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20&quot;&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;h1 class=&quot;text-4xl md:text-6xl font-bold mb-6 animate-fade-in&quot;&gt;
+                    AIGC冉冉-米核创始人
+                &lt;/h1&gt;
+&lt;p class=&quot;text-xl md:text-2xl mb-8 opacity-90&quot;&gt;
+                    高端AI社群 · AI工作流
+                &lt;/p&gt;
+&lt;p class=&quot;text-lg mb-12 max-w-3xl mx-auto opacity-80&quot;&gt;
+                    构建专业AI社群，整合自研智能体平台与实用AI工作流，为您提供从学习到应用的全周期AI解决方案
+                &lt;/p&gt;
+&lt;div class=&quot;flex flex-col sm:flex-row gap-4 justify-center&quot;&gt;
+&lt;button class=&quot;bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 transform hover:scale-105&quot; onclick=&quot;showWechatQR()&quot;&gt;
+&lt;i class=&quot;fas fa-users mr-2&quot;&gt;&lt;/i&gt;
+                        加入AI社群
+                    &lt;/button&gt;
+&lt;button class=&quot;border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300 transform hover:scale-105&quot; onclick=&quot;showVideoModal()&quot;&gt;
+&lt;i class=&quot;fas fa-play mr-2&quot;&gt;&lt;/i&gt;
+                        如何领取免费工作流？
+                    &lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;wave-bottom&quot;&gt;&lt;/div&gt;
+&lt;/section&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Section 2</strong>
+                                </div>
+                                <div class="component-content">
+                                    <section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    为什么选择米核AI？
+                </h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    我们致力于为AI爱好者和专业人士提供最优质的学习环境和实用工具
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="text-center p-8 rounded-xl bg-gradient-to-br from-blue-50 to-indigo-50 hover:shadow-lg transition duration-300">
+<div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="fas fa-users text-white text-2xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">高端AI社群</h3>
+<p class="text-gray-600">
+                        汇聚行业专家与AI爱好者，提供高质量内容分享、直播答疑和深度交流机会
+                    </p>
+</div>
+<div class="text-center p-8 rounded-xl bg-gradient-to-br from-purple-50 to-pink-50 hover:shadow-lg transition duration-300">
+<div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="fas fa-robot text-white text-2xl"></i>
+</div>
+<p class="text-gray-600">
+                    丰富的AI应用视频案例，展示真实的使用场景和效果
+                </p>
+</div>
+<div class="text-center p-8 rounded-xl bg-gradient-to-br from-green-50 to-teal-50 hover:shadow-lg transition duration-300">
+<div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="fas fa-cogs text-white text-2xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">AI工作流</h3>
+<p class="text-gray-600">
+                        精选实用AI工作流模板，涵盖文案生成、图像优化、数据处理等多个领域
+                    </p>
+</div>
+</div>
+</div>
+</section>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;section class=&quot;py-20 bg-white&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+&lt;div class=&quot;text-center mb-16&quot;&gt;
+&lt;h2 class=&quot;text-3xl md:text-4xl font-bold text-gray-900 mb-4&quot;&gt;
+                    为什么选择米核AI？
+                &lt;/h2&gt;
+&lt;p class=&quot;text-xl text-gray-600 max-w-3xl mx-auto&quot;&gt;
+                    我们致力于为AI爱好者和专业人士提供最优质的学习环境和实用工具
+                &lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-1 md:grid-cols-3 gap-8&quot;&gt;
+&lt;div class=&quot;text-center p-8 rounded-xl bg-gradient-to-br from-blue-50 to-indigo-50 hover:shadow-lg transition duration-300&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6&quot;&gt;
+&lt;i class=&quot;fas fa-users text-white text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h3 class=&quot;text-xl font-semibold text-gray-900 mb-4&quot;&gt;高端AI社群&lt;/h3&gt;
+&lt;p class=&quot;text-gray-600&quot;&gt;
+                        汇聚行业专家与AI爱好者，提供高质量内容分享、直播答疑和深度交流机会
+                    &lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-center p-8 rounded-xl bg-gradient-to-br from-purple-50 to-pink-50 hover:shadow-lg transition duration-300&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6&quot;&gt;
+&lt;i class=&quot;fas fa-robot text-white text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;p class=&quot;text-gray-600&quot;&gt;
+                    丰富的AI应用视频案例，展示真实的使用场景和效果
+                &lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-center p-8 rounded-xl bg-gradient-to-br from-green-50 to-teal-50 hover:shadow-lg transition duration-300&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6&quot;&gt;
+&lt;i class=&quot;fas fa-cogs text-white text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h3 class=&quot;text-xl font-semibold text-gray-900 mb-4&quot;&gt;AI工作流&lt;/h3&gt;
+&lt;p class=&quot;text-gray-600&quot;&gt;
+                        精选实用AI工作流模板，涵盖文案生成、图像优化、数据处理等多个领域
+                    &lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Section 3</strong>
+                                </div>
+                                <div class="component-content">
+                                    <section class="py-20 bg-white" id="about">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">关于AIGC冉冉-米核</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    我们致力于构建最专业的AI社群生态，推动人工智能技术的普及与应用
+                </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h3 class="text-2xl font-bold text-gray-900 mb-6">我们的愿景</h3>
+<p class="text-gray-600 mb-6">
+                        随着AIGC技术的快速发展，我们看到了AI工具在各行各业的巨大潜力。AIGC冉冉应运而生，旨在为AI爱好者和专业人士提供一个高质量的学习交流平台。
+                    </p>
+<p class="text-gray-600 mb-6">
+                        我们不仅提供丰富的AI知识内容，更重要的是构建了完整的AI工具生态系统，包括精选AI工作流和丰富的视频案例，让每个人都能轻松掌握和应用AI技术。
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="text-center p-4 bg-blue-50 rounded-lg">
+<div class="text-2xl font-bold text-blue-600 counter" data-target="10000">4000+</div>
+<div class="text-sm text-gray-600">社群成员</div>
+</div>
+<div class="text-center p-4 bg-purple-50 rounded-lg">
+<div class="text-2xl font-bold text-purple-600 counter" data-target="500">300+</div>
+<div class="text-sm text-gray-600">AI工作流</div>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">核心团队</h3>
+<div class="space-y-4">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
+<i class="fas fa-user text-white"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900">AIGC冉冉</h4>
+<p class="text-sm text-gray-600">AI技术专家&amp;联合创始人</p>
+</div>
+</div>
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center">
+<i class="fas fa-user text-white"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900">小米哥</h4>
+<p class="text-sm text-gray-600">米核学院院长</p>
+</div>
+</div>
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center">
+<i class="fas fa-user text-white"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900">法叔</h4>
+<p class="text-sm text-gray-600">产品负责人</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;section class=&quot;py-20 bg-white&quot; id=&quot;about&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+&lt;div class=&quot;text-center mb-16&quot;&gt;
+&lt;h2 class=&quot;text-3xl md:text-4xl font-bold text-gray-900 mb-4&quot;&gt;关于AIGC冉冉-米核&lt;/h2&gt;
+&lt;p class=&quot;text-xl text-gray-600 max-w-3xl mx-auto&quot;&gt;
+                    我们致力于构建最专业的AI社群生态，推动人工智能技术的普及与应用
+                &lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-1 lg:grid-cols-2 gap-12 items-center&quot;&gt;
+&lt;div&gt;
+&lt;h3 class=&quot;text-2xl font-bold text-gray-900 mb-6&quot;&gt;我们的愿景&lt;/h3&gt;
+&lt;p class=&quot;text-gray-600 mb-6&quot;&gt;
+                        随着AIGC技术的快速发展，我们看到了AI工具在各行各业的巨大潜力。AIGC冉冉应运而生，旨在为AI爱好者和专业人士提供一个高质量的学习交流平台。
+                    &lt;/p&gt;
+&lt;p class=&quot;text-gray-600 mb-6&quot;&gt;
+                        我们不仅提供丰富的AI知识内容，更重要的是构建了完整的AI工具生态系统，包括精选AI工作流和丰富的视频案例，让每个人都能轻松掌握和应用AI技术。
+                    &lt;/p&gt;
+&lt;div class=&quot;grid grid-cols-2 gap-4&quot;&gt;
+&lt;div class=&quot;text-center p-4 bg-blue-50 rounded-lg&quot;&gt;
+&lt;div class=&quot;text-2xl font-bold text-blue-600 counter&quot; data-target=&quot;10000&quot;&gt;4000+&lt;/div&gt;
+&lt;div class=&quot;text-sm text-gray-600&quot;&gt;社群成员&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-center p-4 bg-purple-50 rounded-lg&quot;&gt;
+&lt;div class=&quot;text-2xl font-bold text-purple-600 counter&quot; data-target=&quot;500&quot;&gt;300+&lt;/div&gt;
+&lt;div class=&quot;text-sm text-gray-600&quot;&gt;AI工作流&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl&quot;&gt;
+&lt;h3 class=&quot;text-2xl font-bold text-gray-900 mb-6&quot;&gt;核心团队&lt;/h3&gt;
+&lt;div class=&quot;space-y-4&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-4&quot;&gt;
+&lt;div class=&quot;w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center&quot;&gt;
+&lt;i class=&quot;fas fa-user text-white&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900&quot;&gt;AIGC冉冉&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;AI技术专家&amp;amp;联合创始人&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center space-x-4&quot;&gt;
+&lt;div class=&quot;w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center&quot;&gt;
+&lt;i class=&quot;fas fa-user text-white&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900&quot;&gt;小米哥&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;米核学院院长&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center space-x-4&quot;&gt;
+&lt;div class=&quot;w-12 h-12 bg-green-600 rounded-full flex items-center justify-center&quot;&gt;
+&lt;i class=&quot;fas fa-user text-white&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900&quot;&gt;法叔&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;产品负责人&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Section 4</strong>
+                                </div>
+                                <div class="component-content">
+                                    <section class="py-20 bg-gray-50" id="community">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">AI社群会员</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    加入我们的高端AI社群，获得专业指导、资源共享和深度交流机会
+                </p>
+</div>
+<!-- 会员权益 -->
+<div class="mb-16">
+<h3 class="text-2xl font-bold text-center text-gray-900 mb-8">会员专享权益</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-white p-6 rounded-xl shadow-md text-center">
+<div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-graduation-cap text-blue-600 text-2xl"></i>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">专业课程</h4>
+<p class="text-sm text-gray-600">系统性AI学习课程，从基础到进阶</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-md text-center">
+<div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-video text-purple-600 text-2xl"></i>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">直播答疑</h4>
+<p class="text-sm text-gray-600">每周专家直播，实时解答疑问</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-md text-center">
+<div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-download text-green-600 text-2xl"></i>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">资源下载</h4>
+<p class="text-sm text-gray-600">海量AI工作流模板免费下载</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-md text-center">
+<div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-users text-orange-600 text-2xl"></i>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">社群交流</h4>
+<p class="text-sm text-gray-600">与行业专家和同行深度交流</p>
+</div>
+</div>
+</div>
+<!-- 定价方案 -->
+<div class="mb-16">
+<h3 class="text-2xl font-bold text-center text-gray-900 mb-8">会员套餐</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+<!-- 米核AI社 -->
+<div class="bg-white rounded-2xl shadow-lg p-8 price-card hover:shadow-xl transition-all duration-300 cursor-pointer" onclick="showPackageDetail('mihe-society')">
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-users text-white text-2xl"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 mb-2">米核AI社会员</h4>
+<div class="text-3xl font-bold bg-gradient-to-r from-pink-500 to-red-500 bg-clip-text text-transparent mb-1">¥299</div>
+<div class="text-sm text-gray-600 mb-2">/3年</div>
+<div class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">早鸟价 ¥299/3年</div>
+<div class="text-left space-y-3 mb-8">
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">AI基础课程库（50+课程）</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">专属学习社群交流</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">AI工作流模板库（300+）</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">每周AI直播授课</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">在线答疑支持</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 transition duration-300 transform hover:scale-105">
+                                了解详情
+                            </button>
+</div>
+</div>
+<!-- 米核AI学院 -->
+<div class="bg-white rounded-2xl shadow-lg p-8 price-card featured hover:shadow-xl transition-all duration-300 cursor-pointer relative" onclick="showPackageDetail('ai-academy')">
+<div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+<div class="bg-gradient-to-r from-orange-400 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">🔥 推荐</div>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-graduation-cap text-white text-2xl"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 mb-2">米核AI学院合伙人</h4>
+<div class="text-3xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent mb-1">¥1999</div>
+<div class="text-sm text-gray-600 mb-2">/ 10年</div>
+<div class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">早鸟价 ¥1999/10年</div>
+<div class="text-left space-y-3 mb-8">
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">全部AI课程（200+课程）</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">多对1专属导师指导</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">项目实战和作品集</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">就业推荐和内推机会</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">VIP专属服务</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition duration-300 transform hover:scale-105">
+                                立即支付
+                            </button>
+</div>
+</div>
+</div>
+<!-- 限时优惠提示 -->
+<div class="text-center mt-8">
+<div class="bg-gradient-to-r from-yellow-100 to-orange-100 border border-yellow-300 rounded-lg p-4 inline-block">
+<p class="text-orange-800 font-semibold">🎉 限时早鸟优惠进行中！</p>
+<p class="text-orange-600 text-sm">前100名用户享受特价，仅剩 <span class="font-bold text-red-600">23</span> 个名额</p>
+</div>
+</div>
+</div>
+<!-- 加入流程 -->
+<div class="bg-white rounded-2xl p-8 shadow-lg">
+<h3 class="text-2xl font-bold text-center text-gray-900 mb-8">加入流程</h3>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="text-center">
+<div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-white font-bold text-xl">1</span>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">选择套餐</h4>
+<p class="text-sm text-gray-600">根据需求选择合适的会员套餐</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-white font-bold text-xl">2</span>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">完成支付</h4>
+<p class="text-sm text-gray-600">支持微信、支付宝等多种支付方式</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-white font-bold text-xl">3</span>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">账户激活</h4>
+<p class="text-sm text-gray-600">联系冉冉给你交付流程，拉你进会员群</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-orange-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-white font-bold text-xl">4</span>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">开始学习</h4>
+<p class="text-sm text-gray-600">立即享受所有会员权益</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;section class=&quot;py-20 bg-gray-50&quot; id=&quot;community&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+&lt;div class=&quot;text-center mb-16&quot;&gt;
+&lt;h2 class=&quot;text-3xl md:text-4xl font-bold text-gray-900 mb-4&quot;&gt;AI社群会员&lt;/h2&gt;
+&lt;p class=&quot;text-xl text-gray-600 max-w-3xl mx-auto&quot;&gt;
+                    加入我们的高端AI社群，获得专业指导、资源共享和深度交流机会
+                &lt;/p&gt;
+&lt;/div&gt;
+&lt;!-- 会员权益 --&gt;
+&lt;div class=&quot;mb-16&quot;&gt;
+&lt;h3 class=&quot;text-2xl font-bold text-center text-gray-900 mb-8&quot;&gt;会员专享权益&lt;/h3&gt;
+&lt;div class=&quot;grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6&quot;&gt;
+&lt;div class=&quot;bg-white p-6 rounded-xl shadow-md text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;i class=&quot;fas fa-graduation-cap text-blue-600 text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900 mb-2&quot;&gt;专业课程&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;系统性AI学习课程，从基础到进阶&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;bg-white p-6 rounded-xl shadow-md text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;i class=&quot;fas fa-video text-purple-600 text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900 mb-2&quot;&gt;直播答疑&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;每周专家直播，实时解答疑问&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;bg-white p-6 rounded-xl shadow-md text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;i class=&quot;fas fa-download text-green-600 text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900 mb-2&quot;&gt;资源下载&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;海量AI工作流模板免费下载&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;bg-white p-6 rounded-xl shadow-md text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;i class=&quot;fas fa-users text-orange-600 text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900 mb-2&quot;&gt;社群交流&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;与行业专家和同行深度交流&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 定价方案 --&gt;
+&lt;div class=&quot;mb-16&quot;&gt;
+&lt;h3 class=&quot;text-2xl font-bold text-center text-gray-900 mb-8&quot;&gt;会员套餐&lt;/h3&gt;
+&lt;div class=&quot;grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto&quot;&gt;
+&lt;!-- 米核AI社 --&gt;
+&lt;div class=&quot;bg-white rounded-2xl shadow-lg p-8 price-card hover:shadow-xl transition-all duration-300 cursor-pointer&quot; onclick=&quot;showPackageDetail(&#x27;mihe-society&#x27;)&quot;&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;i class=&quot;fas fa-users text-white text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;text-xl font-bold text-gray-900 mb-2&quot;&gt;米核AI社会员&lt;/h4&gt;
+&lt;div class=&quot;text-3xl font-bold bg-gradient-to-r from-pink-500 to-red-500 bg-clip-text text-transparent mb-1&quot;&gt;¥299&lt;/div&gt;
+&lt;div class=&quot;text-sm text-gray-600 mb-2&quot;&gt;/3年&lt;/div&gt;
+&lt;div class=&quot;bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-semibold mb-6&quot;&gt;早鸟价 ¥299/3年&lt;/div&gt;
+&lt;div class=&quot;text-left space-y-3 mb-8&quot;&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;AI基础课程库（50+课程）&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;专属学习社群交流&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;AI工作流模板库（300+）&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;每周AI直播授课&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;在线答疑支持&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;button class=&quot;w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 transition duration-300 transform hover:scale-105&quot;&gt;
+                                了解详情
+                            &lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 米核AI学院 --&gt;
+&lt;div class=&quot;bg-white rounded-2xl shadow-lg p-8 price-card featured hover:shadow-xl transition-all duration-300 cursor-pointer relative&quot; onclick=&quot;showPackageDetail(&#x27;ai-academy&#x27;)&quot;&gt;
+&lt;div class=&quot;absolute -top-4 left-1/2 transform -translate-x-1/2&quot;&gt;
+&lt;div class=&quot;bg-gradient-to-r from-orange-400 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg&quot;&gt;🔥 推荐&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;i class=&quot;fas fa-graduation-cap text-white text-2xl&quot;&gt;&lt;/i&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;text-xl font-bold text-gray-900 mb-2&quot;&gt;米核AI学院合伙人&lt;/h4&gt;
+&lt;div class=&quot;text-3xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent mb-1&quot;&gt;¥1999&lt;/div&gt;
+&lt;div class=&quot;text-sm text-gray-600 mb-2&quot;&gt;/ 10年&lt;/div&gt;
+&lt;div class=&quot;bg-green-100 text-green-600 px-3 py-1 rounded-full text-xs font-semibold mb-6&quot;&gt;早鸟价 ¥1999/10年&lt;/div&gt;
+&lt;div class=&quot;text-left space-y-3 mb-8&quot;&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;全部AI课程（200+课程）&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;多对1专属导师指导&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;项目实战和作品集&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;就业推荐和内推机会&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center&quot;&gt;
+&lt;i class=&quot;fas fa-check text-green-500 mr-3&quot;&gt;&lt;/i&gt;
+&lt;span class=&quot;text-gray-600&quot;&gt;VIP专属服务&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;button class=&quot;w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition duration-300 transform hover:scale-105&quot;&gt;
+                                立即支付
+                            &lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 限时优惠提示 --&gt;
+&lt;div class=&quot;text-center mt-8&quot;&gt;
+&lt;div class=&quot;bg-gradient-to-r from-yellow-100 to-orange-100 border border-yellow-300 rounded-lg p-4 inline-block&quot;&gt;
+&lt;p class=&quot;text-orange-800 font-semibold&quot;&gt;🎉 限时早鸟优惠进行中！&lt;/p&gt;
+&lt;p class=&quot;text-orange-600 text-sm&quot;&gt;前100名用户享受特价，仅剩 &lt;span class=&quot;font-bold text-red-600&quot;&gt;23&lt;/span&gt; 个名额&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- 加入流程 --&gt;
+&lt;div class=&quot;bg-white rounded-2xl p-8 shadow-lg&quot;&gt;
+&lt;h3 class=&quot;text-2xl font-bold text-center text-gray-900 mb-8&quot;&gt;加入流程&lt;/h3&gt;
+&lt;div class=&quot;grid grid-cols-1 md:grid-cols-4 gap-6&quot;&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;span class=&quot;text-white font-bold text-xl&quot;&gt;1&lt;/span&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900 mb-2&quot;&gt;选择套餐&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;根据需求选择合适的会员套餐&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;span class=&quot;text-white font-bold text-xl&quot;&gt;2&lt;/span&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900 mb-2&quot;&gt;完成支付&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;支持微信、支付宝等多种支付方式&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;span class=&quot;text-white font-bold text-xl&quot;&gt;3&lt;/span&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900 mb-2&quot;&gt;账户激活&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;联系冉冉给你交付流程，拉你进会员群&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-center&quot;&gt;
+&lt;div class=&quot;w-16 h-16 bg-orange-600 rounded-full flex items-center justify-center mx-auto mb-4&quot;&gt;
+&lt;span class=&quot;text-white font-bold text-xl&quot;&gt;4&lt;/span&gt;
+&lt;/div&gt;
+&lt;h4 class=&quot;font-semibold text-gray-900 mb-2&quot;&gt;开始学习&lt;/h4&gt;
+&lt;p class=&quot;text-sm text-gray-600&quot;&gt;立即享受所有会员权益&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;</pre>
+                                </div>
+                            </div>
+                            <h2>Mobile Components</h2>
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Mobile 1</strong>
+                                </div>
+                                <div class="component-content">
+                                    <button class="mobile-menu-button">
+<i class="fas fa-bars text-gray-700"></i>
+</button>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;button class=&quot;mobile-menu-button&quot;&gt;
+&lt;i class=&quot;fas fa-bars text-gray-700&quot;&gt;&lt;/i&gt;
+&lt;/button&gt;</pre>
+                                </div>
+                            </div>
+                            
+                            <div class="component">
+                                <div class="component-header">
+                                    <strong>Mobile 2</strong>
+                                </div>
+                                <div class="component-content">
+                                    <div class="mobile-menu hidden md:hidden">
+<div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="#home">首页</a>
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="community.html">AI社群</a>
+<a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="workflows.html">AI工作流</a>
+<a class="block w-full text-center bg-blue-600 text-white px-3 py-2 rounded-lg hover:bg-blue-700 transition duration-300" href="https://www.miheai.com?share_id=14290" target="_blank">
+                    立即加入
+                </a>
+</div>
+</div>
+                                </div>
+                                <div class="component-code">
+                                    <pre>&lt;div class=&quot;mobile-menu hidden md:hidden&quot;&gt;
+&lt;div class=&quot;px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg&quot;&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;#home&quot;&gt;首页&lt;/a&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;community.html&quot;&gt;AI社群&lt;/a&gt;
+&lt;a class=&quot;block px-3 py-2 text-gray-700 hover:text-blue-600&quot; href=&quot;workflows.html&quot;&gt;AI工作流&lt;/a&gt;
+&lt;a class=&quot;block w-full text-center bg-blue-600 text-white px-3 py-2 rounded-lg hover:bg-blue-700 transition duration-300&quot; href=&quot;https://www.miheai.com?share_id=14290&quot; target=&quot;_blank&quot;&gt;
+                    立即加入
+                &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre>
+                                </div>
+                            </div>
+                            
+            </body>
+            </html>
+            

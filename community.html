@@ -1,0 +1,970 @@
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>米核AI洋洋-会员</title>
+<meta content="加入AIGC洋洋的AI社群，享受专业AI学习资源、专家指导和实用工具，开启您的AI之旅。" name="description"/>
+<link href="img/logo.png" rel="icon" type="image/png"/>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<link href="css/common.css" rel="stylesheet"/></head>
+<body class="bg-gray-50">
+<!-- 导航栏 -->
+<nav id="navbar" class="navbar-transparent fixed w-full z-50 transition-all duration-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between h-16">
+<div class="flex items-center">
+<div class="flex-shrink-0">
+<a href="index.html" class="logo-container flex items-center cursor-pointer hover:opacity-80 transition duration-300">
+<img alt="米核AI" class="h-8 w-auto mr-2 logo-image" src="img/logo.png"/>
+<span class="text-2xl font-bold logo-text">米核AI</span>
+</a>
+</div>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a href="index.html" class="nav-link flex items-center px-4 py-2 rounded-lg transition-all duration-300">
+<i class="fas fa-home mr-2"></i>首页
+</a>
+<a href="community.html" class="nav-link flex items-center font-semibold px-4 py-2 rounded-lg transition-all duration-300 nav-current">
+<i class="fas fa-users mr-2"></i>会员
+</a>
+<!-- <a href="workflows.html" class="nav-link px-4 py-2 rounded-lg transition-all duration-300">AI工作流</a> -->
+</div>
+<div class="md:hidden flex items-center">
+<button class="mobile-menu-button navbar-mobile-btn">
+<i class="fas fa-bars"></i>
+</button>
+</div>
+</div>
+</div>
+<!-- 移动端菜单 -->
+<div class="mobile-menu hidden md:hidden" id="mobile-menu">
+<div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+<a class="flex items-center block px-3 py-2 text-gray-700 hover:text-blue-600" href="index.html">
+    <i class="fas fa-home mr-2"></i>首页
+</a>
+<a href="community.html" class="flex items-center block px-3 py-2 text-gray-700 hover:text-blue-600">
+                    <i class="fas fa-users mr-2"></i>会员
+                </a>
+                <a class="block px-3 py-2 text-gray-700 hover:text-blue-600" href="workflows.html">AI工作流</a>
+<!-- <a href="cases.html" class="block px-3 py-2 text-gray-700 hover:text-blue-600">用户案例</a>  -->
+</div>
+</div>
+</nav>
+
+
+    <!-- 主页横幅 -->
+    <section class="pt-16 text-white relative overflow-hidden background-carousel" id="home">
+        <div class="carousel-slide active">
+            <img src="img/背景.png" alt="背景图片1" class="w-full h-full object-cover">
+        </div>
+        <div class="carousel-slide">
+            <img src="img/背景2.png" alt="背景图片2" class="w-full h-full object-cover">
+        </div>
+        <div class="carousel-slide">
+            <img src="img/背景3.png" alt="背景图片3" class="w-full h-full object-cover">
+        </div>
+        
+        <!-- 轮播指示器 -->
+        <div class="carousel-indicators">
+            <button class="indicator active" onclick="goToSlide(0)"></button>
+            <button class="indicator" onclick="goToSlide(1)"></button>
+            <button class="indicator" onclick="goToSlide(2)"></button>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 relative z-10">
+    <!-- 社交媒体图标 - 竖直排列在右边 -->
+    <div class="social-icons-vertical">
+        <div class="social-icon-vertical" onclick="showWechatModal()" data-tooltip="微信">
+            <i class="fab fa-weixin text-green-500"></i>
+        </div>
+        <div class="social-icon-vertical" onclick="showQQModal()" data-tooltip="QQ">
+            <i class="fab fa-qq text-blue-500"></i>
+        </div>
+        <div class="social-icon-vertical" onclick="showEmailModal()" data-tooltip="邮箱">
+            <i class="fas fa-envelope text-red-500"></i>
+        </div>
+        <div class="social-icon-vertical" onclick="showXiaohongshuModal()" data-tooltip="小红书">
+            <i class="fas fa-book text-pink-500"></i>
+        </div>
+        <div class="social-icon-vertical" onclick="showBilibiliModal()" data-tooltip="B站">
+            <i class="fab fa-bilibili text-pink-500"></i>
+        </div>
+        <div class="social-icon-vertical" onclick="showTiktokModal()" data-tooltip="抖音">
+            <i class="fab fa-tiktok text-black"></i>
+        </div>
+    </div>
+<div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">
+                    米核-AIGC洋洋
+                </h1>
+                <p class="text-xl md:text-2xl mb-8">
+                    高端AI社群 · 专注AI变现
+                </p>
+                <p class="text-lg mb-12 max-w-3xl mx-auto">
+                    构建专业AI社群，整合自研AI平台，开发实用AI工具，搭建实用AI智能体，为您提供从学习、应用到变现的全周期AI解决方案
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button onclick="showJoinModal()" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-blue-700 transition duration-300 shadow-lg flex items-center justify-center">
+                        <i class="fas fa-users mr-2"></i>
+                        加入会员
+                    </button>
+                    <a href="https://www.miheai.com/?share_id=14323" target="_blank" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-blue-700 transition duration-300 shadow-lg flex items-center justify-center">
+                        <i class="fas fa-external-link-alt mr-2"></i>
+                        进入官网
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 会员权益 -->
+    <section class="py-12 bg-white" id="benefits">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">会员专属权益</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    加入AIGC洋洋的AI米核社群，享受全方位的AI学习与应用支持
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- 权益1 -->
+<div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-xl hover:shadow-lg transition duration-300">
+<div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mb-6">
+<i class="fas fa-graduation-cap text-white text-2xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">专业课程体系</h3>
+<ul class="text-gray-600 space-y-2">
+<li class="flex items-center">
+<i class="fas fa-check-circle text-blue-600 mr-2"></i>
+                            系统化AI课程
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-blue-600 mr-2"></i>
+                            实战项目指导
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-blue-600 mr-2"></i>
+                            定期直播教学
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-blue-600 mr-2"></i>
+                            课程资料下载
+                        </li>
+</ul>
+</div>
+<!-- 权益2 -->
+<div class="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-xl hover:shadow-lg transition duration-300">
+<div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mb-6">
+<i class="fas fa-comments text-white text-2xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">专属交流社区</h3>
+<ul class="text-gray-600 space-y-2">
+<li class="flex items-center">
+<i class="fas fa-check-circle text-purple-600 mr-2"></i>
+                            行业专家答疑
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-purple-600 mr-2"></i>
+                            同好深度交流
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-purple-600 mr-2"></i>
+                            项目合作机会
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-purple-600 mr-2"></i>
+                            资源分享平台
+                        </li>
+</ul>
+</div>
+<!-- 权益3 -->
+<div class="bg-gradient-to-br from-green-50 to-teal-50 p-8 rounded-xl hover:shadow-lg transition duration-300">
+<div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mb-6">
+<i class="fas fa-tools text-white text-2xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">专属工具权限</h3>
+<ul class="text-gray-600 space-y-2">
+<li class="flex items-center">
+<i class="fas fa-check-circle text-green-600 mr-2"></i>
+                            智能体平台高级功能
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-green-600 mr-2"></i>
+                            AI工作流模板库
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-green-600 mr-2"></i>
+                            专属API访问权限
+                        </li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-green-600 mr-2"></i>
+                            优先体验新功能
+                        </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- 定价体系 -->
+<section class="py-12 bg-gray-50" id="pricing">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">选择适合您的套餐</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    我们提供多种会员套餐，满足不同层次的需求
+                </p>
+</div>
+<!-- 套餐对比表 -->
+<div class="bg-white rounded-xl shadow-lg overflow-hidden mb-12">
+<div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white p-6 text-center">
+<h3 class="text-2xl font-bold mb-2">套餐功能对比</h3>
+<p class="text-blue-100">选择最适合您的学习方案</p>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-4 text-left text-sm font-semibold text-gray-900 w-1/4">功能</th>
+<th class="px-6 py-4 text-center text-sm font-semibold text-gray-900 w-1/4">
+<div class="flex flex-col items-center">
+<span class="text-lg font-bold text-blue-600">体验VIP</span>
+<span class="text-xs text-gray-500">¥29/30天</span>
+</div>
+</th>
+<th class="px-6 py-4 text-center text-sm font-semibold text-gray-900 w-1/4">
+<div class="flex flex-col items-center">
+<span class="text-lg font-bold text-purple-600">VIP年卡会员</span>
+<span class="text-xs text-gray-500">¥299/3年</span>
+</div>
+</th>
+<th class="px-6 py-4 text-center text-sm font-semibold text-gray-900 w-1/4">
+<div class="flex flex-col items-center">
+<span class="text-lg font-bold text-orange-600">SVIP年卡会员</span>
+<span class="text-xs text-gray-500">¥1999/10年</span>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr class="hover:bg-gray-50">
+<td class="px-6 py-4 text-sm text-gray-900 font-medium">适用人群</td>
+<td class="px-6 py-4 text-sm text-gray-600 text-center">
+<div class="space-y-1">
+<div>AI初学者</div>
+<div>想体验智能体功能</div>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600 text-center">
+<div class="space-y-1">
+<div>想要深度学习AI的用户</div>
+<div>需要大量智能体资源</div>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600 text-center">
+<div class="space-y-1">
+<div>AI创业者/从业者</div>
+<div>想做AI个人IP</div>
+<div>需要代理返佣权限</div>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 bg-green-50">
+<td class="px-6 py-4 text-sm text-gray-900 font-medium">提示词数量</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">300个</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">6000+个</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">无限制</span>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 bg-green-50">
+<td class="px-6 py-4 text-sm text-gray-900 font-medium">工作流数量</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">80个</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">200+个</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">无限制</span>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 bg-green-50">
+<td class="px-6 py-4 text-sm text-gray-900 font-medium">学习教程</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-check-circle text-green-500 text-xl"></i>
+</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-check-circle text-green-500 text-xl"></i>
+</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-check-circle text-green-500 text-xl"></i>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 bg-green-50">
+<td class="px-6 py-4 text-sm text-gray-900 font-medium">学习交流群</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">无</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">AI米核社</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-gray-600">AI米核学院</span>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 bg-red-50">
+<td class="px-6 py-4 text-sm text-gray-900 font-medium">代理返佣权限</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-times-circle text-red-500 text-xl"></i>
+</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-times-circle text-red-500 text-xl"></i>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="text-sm text-green-600 font-semibold">80%返佣</span>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 bg-red-50">
+<td class="px-6 py-4 text-sm text-gray-900 font-medium">一对一精品陪伴</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-times-circle text-red-500 text-xl"></i>
+</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-times-circle text-red-500 text-xl"></i>
+</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-check-circle text-green-500 text-xl"></i>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 bg-red-50">
+<td class="px-6 py-4 text-sm text-gray-900 font-medium">千万级AI获客实战指导</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-times-circle text-red-500 text-xl"></i>
+</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-times-circle text-red-500 text-xl"></i>
+</td>
+<td class="px-6 py-4 text-center">
+<i class="fas fa-check-circle text-green-500 text-xl"></i>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- 价格卡片 -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+<!-- 体验VIP -->
+<div class="bg-white rounded-2xl shadow-lg p-8 price-card hover:shadow-xl transition-all duration-300">
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-cyan-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-star text-white text-2xl"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 mb-2">体验VIP</h4>
+<div class="text-3xl font-bold bg-gradient-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent mb-1">¥29</div>
+<div class="text-gray-500 line-through mb-1">原价: ¥299</div>
+<div class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">限时免费</div>
+<div class="text-left space-y-3 mb-8">
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">体验VIP</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁80个工作流/30天下载时间</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁300个商用提示词</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁免费学习教程</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁智能体教学视频</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁系统化学习方法</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-cyan-700 transition duration-300 transform hover:scale-105" onclick="showContactModal()">
+                            联系洋洋限时免费领
+                        </button>
+</div>
+</div>
+<!-- VIP年卡会员 -->
+<div class="bg-white rounded-2xl shadow-lg p-8 price-card hover:shadow-xl transition-all duration-300">
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-crown text-white text-2xl"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 mb-2">VIP年卡会员</h4>
+<div class="text-3xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent mb-1">¥299</div>
+<div class="text-gray-500 line-through mb-1">原价: ¥999</div>
+<div class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">限时2.8折</div>
+<div class="text-left space-y-3 mb-8">
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">米核插件享受VIP折扣</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁200+工作流并长期更新</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁6000+商用提示词并长期更新</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁会员专享商用智能体</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁基础智能体教学课程</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁高级智能体教学课程</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">进千人会员交流学习群</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">客服一周六天密集答疑</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">每周一节商用智能体教学课</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition duration-300 transform hover:scale-105" onclick="showFirstImageModal()">
+                            立即支付
+                        </button>
+</div>
+</div>
+<!-- SVIP年卡会员 -->
+<div class="bg-white rounded-2xl shadow-lg p-8 price-card hover:shadow-xl transition-all duration-300">
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="fas fa-crown text-white text-2xl"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 mb-2">AI米核学院合伙人</h4>
+<div class="text-3xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent mb-1">¥1999</div>
+<div class="text-gray-500 line-through mb-1">原价: ¥6999</div>
+<div class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-semibold mb-6">限时2.8折</div>
+<div class="text-left space-y-3 mb-8">
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">享受米核智能体学习VIP年卡所有服务</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">米核插件享有SVIP折扣</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">代理米核VIP会员80%返佣</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">一对一小群陪跑/作业推进</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">首充算力用户10%返佣</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">代理米核全系列产品高返佣</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">解锁本平台所有教学课程</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">AIE（AI工程师）系统教学</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">AIP（AI赛道IP）全域获客教学</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">AIP各航道导师全程带教</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">累计400H+直播赋能</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">月度AIP训练营</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">不定期超级个体线下聚会</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-check text-green-500 mr-3"></i>
+<span class="text-gray-600">为保证圈子质量，需要面试加入</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 transition duration-300 transform hover:scale-105" onclick="showSecondImageModal()">
+                            立即支付
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 加入流程 -->
+<section class="py-20 bg-white" id="process">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">加入流程</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    简单四步，开启您的AI学习之旅
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="text-center">
+<div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-white font-bold text-xl">1</span>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">选择套餐</h4>
+<p class="text-sm text-gray-600">根据需求选择合适的会员套餐</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-white font-bold text-xl">2</span>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">完成支付</h4>
+<p class="text-sm text-gray-600">支持微信、支付宝等多种支付方式</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-white font-bold text-xl">3</span>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">账户激活</h4>
+<p class="text-sm text-gray-600">联系洋洋给你交付流程，拉你进会员群</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-white font-bold text-xl">4</span>
+</div>
+<h4 class="font-semibold text-gray-900 mb-2">开始学习</h4>
+<p class="text-sm text-gray-600">立即享受所有会员权益</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-gray-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-xl font-bold mb-4">AIGC洋洋</h3>
+<p class="text-gray-400 mb-4">
+                        专业AI社群与智能体平台，助力您的AI学习与应用之路
+                    </p>
+<div class="flex space-x-4">
+<a class="text-gray-400 hover:text-white transition duration-300" href="#" onclick="showContactModal(); return false;">
+<i class="fab fa-weixin text-xl"></i>
+</a>
+<a class="text-gray-400 hover:text-white transition duration-300" href="#">
+<i class="fab fa-qq text-xl"></i>
+</a>
+<a class="text-gray-400 hover:text-white transition duration-300" href="#">
+<i class="fab fa-weibo text-xl"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-semibold mb-4">服务内容</h4>
+<ul class="space-y-2 text-gray-400">
+<li><a class="hover:text-white transition duration-300" href="community.html">AI社群</a></li>
+<li><a class="hover:text-white transition duration-300" href="https://www.miheai.com/?share_id=14323#/workflow-center" target="_blank">视频案例</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-4">联系方式</h4>
+<ul class="space-y-2 text-gray-400">
+<li><i class="fas fa-envelope mr-2"></i>1551968160@qq.com</li>
+<li><i class="fas fa-phone mr-2"></i>17352921195</li>
+<li><i class="fas fa-map-marker-alt mr-2"></i>湖北省荆州市</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+<p>© 2025 AIGC洋洋. 保留所有权利.</p>
+</div>
+</div>
+</footer>
+
+<!-- 第一张图弹窗 -->
+<div id="firstImageModal" class="fixed inset-0 bg-blue-900 bg-opacity-30 hidden z-50 flex items-center justify-center">
+    <div class="bg-white rounded-lg shadow-2xl relative" style="width: 400px; max-width: 90vw; margin: auto;">
+        <button onclick="closeFirstImageModal()" class="absolute top-3 right-3 text-gray-500 hover:text-gray-700 z-10">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+        <div class="text-center p-6">
+            <i class="fas fa-users text-blue-600 text-4xl mb-4"></i>
+            <h3 class="text-xl font-bold mb-4">加入米核AI社</h3>
+            
+            <!-- 第一张图片 -->
+            <div class="relative mb-6">
+                <div class="overflow-hidden rounded-lg">
+                    <img src="./img/ai社.jpg" alt="加入米核AI社" class="w-full h-auto rounded-lg" style="max-height: 300px; object-fit: contain;">
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <p class="text-lg font-semibold text-gray-800">请付完款及时联系洋洋，给您安排客服</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 第二张图弹窗 -->
+<div id="secondImageModal" class="fixed inset-0 bg-blue-900 bg-opacity-30 hidden z-50 flex items-center justify-center">
+    <div class="bg-white rounded-lg shadow-2xl relative" style="width: 400px; max-width: 90vw; margin: auto;">
+        <button onclick="closeSecondImageModal()" class="absolute top-3 right-3 text-gray-500 hover:text-gray-700 z-10">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+        <div class="text-center p-6">
+            <i class="fas fa-users text-purple-600 text-4xl mb-4"></i>
+            <h3 class="text-xl font-bold mb-4">加入米核AI学院</h3>
+            
+            <!-- 第二张图片 -->
+            <div class="relative mb-6">
+                <div class="overflow-hidden rounded-lg">
+                    <img src="./img/ai学院.jpg" alt="加入米核AI学院" class="w-full h-auto rounded-lg" style="max-height: 300px; object-fit: contain;">
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <p class="text-lg font-semibold text-gray-800">请付完款及时联系洋洋，给您安排客服</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 加入社群弹窗 -->
+<div id="joinModal" class="fixed inset-0 bg-blue-900 bg-opacity-30 hidden z-50 flex items-center justify-center">
+    <div class="bg-white rounded-lg shadow-2xl relative" style="width: 400px; max-width: 90vw; margin: auto;">
+        <button onclick="closeJoinModal()" class="absolute top-3 right-3 text-gray-500 hover:text-gray-700 z-10">
+            <i class="fas fa-times text-xl"></i>
+        </button>
+        <div class="text-center p-6">
+            <i class="fas fa-users text-blue-600 text-4xl mb-4"></i>
+            <h3 class="text-xl font-bold mb-4">请选择你要加入的社群</h3>
+            
+            <!-- 图片轮播容器 -->
+            <div class="relative mb-6">
+                <div class="overflow-hidden rounded-lg">
+                    <div id="imageSlider" class="flex transition-transform duration-300 ease-in-out">
+                        <!-- 第一张图片 - 米核AI社 -->
+                        <div class="w-full flex-shrink-0">
+                            <img src="./img/ai社.jpg" alt="加入米核AI社" class="w-full h-auto rounded-lg" style="max-height: 300px; object-fit: contain;">
+                        </div>
+                        <!-- 第二张图片 - 米核AI学院 -->
+                        <div class="w-full flex-shrink-0">
+                            <img src="./img/ai学院.jpg" alt="加入米核AI学院" class="w-full h-auto rounded-lg" style="max-height: 300px; object-fit: contain;">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 左右切换按钮 -->
+                <button onclick="previousImage()" class="absolute left-2 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full p-2 shadow-lg">
+                    <i class="fas fa-chevron-left text-gray-600"></i>
+                </button>
+                <button onclick="nextImage()" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-80 hover:bg-opacity-100 rounded-full p-2 shadow-lg">
+                    <i class="fas fa-chevron-right text-gray-600"></i>
+                </button>
+                
+                <!-- 指示器 -->
+                <div class="flex justify-center mt-4 space-x-2">
+                    <button onclick="goToImage(0)" class="w-3 h-3 rounded-full bg-blue-600 indicator"></button>
+                    <button onclick="goToImage(1)" class="w-3 h-3 rounded-full bg-gray-300 indicator"></button>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <p class="text-lg font-semibold text-gray-800">请付完款及时联系洋洋，给您安排客服</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 支付弹窗 -->
+<div class="fixed inset-0 bg-blue-900 bg-opacity-30 hidden z-50 flex items-center justify-center p-4" id="paymentModal">
+<div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto relative">
+<button class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl font-bold z-10" onclick="closePaymentModal()">×</button>
+<div id="paymentContent"></div>
+</div>
+</div>
+
+
+
+<!-- 联系我弹窗 -->
+<div id="contactModal" class="fixed inset-0 bg-blue-900 bg-opacity-30 hidden z-50 flex items-center justify-center">
+<div class="bg-white rounded-lg p-8 max-w-md mx-4 relative">
+<button onclick="closeContactModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+<i class="fas fa-times text-xl"></i>
+</button>
+<div class="text-center">
+<i class="fas fa-envelope text-green-600 text-4xl mb-4"></i>
+<h3 class="text-xl font-bold mb-4">联系我</h3>
+<p class="text-gray-600 mb-6">扫描下方二维码，添加AIGC洋洋微信，获取专业AI咨询服务</p>
+<div class="bg-gray-100 p-4 rounded-lg mb-4">
+<img src="img/wechat-yy.png" alt="联系我们二维码" class="mx-auto">
+</div>
+<div class="text-sm text-gray-500">
+<p class="mb-2"><i class="fas fa-wechat mr-2"></i>微信号：Yber0110</p>
+<p><i class="fas fa-clock mr-2"></i>工作时间：每天12:00-24:00</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 社交媒体弹窗 -->
+<!-- 微信弹窗 -->
+    <div id="wechatModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+        <div class="bg-white rounded-lg p-8 mx-4 relative" style="max-width: 400px !important; width: 90vw;">
+            <div class="text-center mb-4">
+                <i class="fab fa-weixin text-green-500 text-4xl mb-2"></i>
+            </div>
+            <button onclick="closeWechatModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="text-center mb-4">
+                <h3 class="text-lg font-semibold">微信联系我</h3>
+            </div>
+            <div class="text-center">
+                <img src="img/wechat-yy.png" alt="微信二维码" class="mx-auto mb-4 w-64 h-64 object-cover">
+                <p class="text-gray-600">扫描二维码添加微信</p>
+                <p class="text-sm text-gray-500 mt-2">微信号：Yber0110</p>
+            </div>
+        </div>
+    </div>
+
+<!-- QQ弹窗 -->
+<div id="qqModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg p-8 mx-4 relative" style="max-width: 400px !important; width: 90vw;">
+        <div class="text-center mb-4">
+            <i class="fab fa-qq text-blue-500 text-4xl mb-2"></i>
+        </div>
+        <button onclick="closeQQModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="text-center mb-4">
+            <h3 class="text-lg font-semibold">QQ联系我</h3>
+        </div>
+        <div class="text-center">
+             <img src="img/QQ.jpg" alt="QQ二维码" class="mx-auto mb-4 w-64 h-64 object-cover">
+             <p class="text-gray-600">扫描二维码添加QQ</p>
+             <p class="text-sm text-gray-500 mt-2">QQ号：1551968160</p>
+         </div>
+    </div>
+</div>
+
+<!-- 邮箱弹窗 -->
+<div id="emailModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg p-8 mx-4 relative" style="max-width: 400px !important; width: 90vw;">
+        <div class="text-center mb-4">
+            <i class="fas fa-envelope text-blue-500 text-4xl mb-2"></i>
+        </div>
+        <button onclick="closeEmailModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="text-center mb-4">
+            <h3 class="text-lg font-semibold">邮箱联系我</h3>
+        </div>
+        <div class="text-center">
+            <p class="text-gray-600 mb-4">邮箱地址：</p>
+            <p class="text-lg font-mono bg-gray-100 p-3 rounded mb-4">1551968160@qq.com</p>
+            <button onclick="copyEmail()" class="copy-btn bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition duration-300">
+                复制邮箱地址
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- B站弹窗 -->
+<div id="bilibiliModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg p-8 mx-4 relative" style="max-width: 400px !important; width: 90vw;">
+        <div class="text-center mb-4">
+            <i class="fab fa-bilibili text-pink-500 text-4xl mb-2"></i>
+        </div>
+        <button onclick="closeBilibiliModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="text-center mb-4">
+            <h3 class="text-lg font-semibold">B站关注我</h3>
+        </div>
+        <div class="text-center">
+             <img src="img/b站.jpg" alt="B站二维码" class="mx-auto mb-4 w-64 h-64 object-cover">
+             <p class="text-gray-600">扫描二维码关注B站</p>
+             <p class="text-sm text-gray-500 mt-2">B站：米核AI洋洋</p>
+         </div>
+    </div>
+</div>
+
+<!-- 抖音弹窗 -->
+<div id="tiktokModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg p-8 mx-4 relative" style="max-width: 400px !important; width: 90vw;">
+        <div class="text-center mb-4">
+            <i class="fab fa-tiktok text-black text-4xl mb-2"></i>
+        </div>
+        <button onclick="closeTiktokModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="text-center mb-4">
+            <h3 class="text-lg font-semibold">抖音关注我</h3>
+        </div>
+        <div class="text-center">
+             <img src="img/抖音.jpg" alt="抖音二维码" class="mx-auto mb-4 w-64 h-64 object-cover">
+             <p class="text-gray-600">扫描二维码关注抖音</p>
+             <p class="text-sm text-gray-500 mt-2">抖音：AIGC.洋洋</p>
+         </div>
+    </div>
+</div>
+
+<!-- 小红书弹窗 -->
+<div id="xiaohongshuModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg p-8 mx-4 relative" style="max-width: 400px !important; width: 90vw;">
+        <div class="text-center mb-4">
+            <i class="fas fa-book text-pink-500 text-4xl mb-2"></i>
+        </div>
+        <button onclick="closeXiaohongshuModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="text-center mb-4">
+            <h3 class="text-lg font-semibold">小红书关注我</h3>
+        </div>
+        <div class="text-center">
+             <img src="img/小红书.jpg" alt="小红书二维码" class="mx-auto mb-4 w-64 h-64 object-cover">
+             <p class="text-gray-600">扫描二维码关注小红书</p>
+             <p class="text-sm text-gray-500 mt-2">小红书：米核AI洋洋</p>
+         </div>
+    </div>
+</div>
+
+    <script>
+        // 图片轮播相关变量
+        let currentImageIndex = 0;
+        const totalImages = 2;
+
+        // 微信二维码弹窗
+        function showWechatQR() {
+            // 可以在这里添加微信二维码弹窗逻辑
+            alert('请添加微信：AIGC洋洋');
+        }
+
+        // 图片轮播功能
+        function nextImage() {
+            if (currentImageIndex < totalImages - 1) {
+                currentImageIndex++;
+                updateSlider();
+            }
+        }
+
+        function previousImage() {
+            if (currentImageIndex > 0) {
+                currentImageIndex--;
+                updateSlider();
+            }
+        }
+
+        function goToImage(index) {
+            if (index >= 0 && index < totalImages) {
+                currentImageIndex = index;
+                updateSlider();
+            }
+        }
+
+        function updateSlider() {
+            const slider = document.getElementById('imageSlider');
+            const indicators = document.querySelectorAll('.indicator');
+            const prevBtn = document.querySelector('button[onclick="previousImage()"]');
+            const nextBtn = document.querySelector('button[onclick="nextImage()"]');
+            
+            if (slider) {
+                slider.style.transform = `translateX(-${currentImageIndex * 100}%)`;
+            }
+            
+            // 更新指示器
+            indicators.forEach((indicator, index) => {
+                if (index === currentImageIndex) {
+                    indicator.classList.remove('bg-gray-300');
+                    indicator.classList.add('bg-blue-600');
+                } else {
+                    indicator.classList.remove('bg-blue-600');
+                    indicator.classList.add('bg-gray-300');
+                }
+            });
+            
+            // 更新按钮状态
+            if (prevBtn) {
+                if (currentImageIndex === 0) {
+                    prevBtn.style.opacity = '0.5';
+                    prevBtn.style.cursor = 'not-allowed';
+                } else {
+                    prevBtn.style.opacity = '1';
+                    prevBtn.style.cursor = 'pointer';
+                }
+            }
+            
+            if (nextBtn) {
+                if (currentImageIndex === totalImages - 1) {
+                    nextBtn.style.opacity = '0.5';
+                    nextBtn.style.cursor = 'not-allowed';
+                } else {
+                    nextBtn.style.opacity = '1';
+                    nextBtn.style.cursor = 'pointer';
+                }
+            }
+        }
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.remove('navbar-transparent');
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+                navbar.classList.add('navbar-transparent');
+            }
+        });
+
+        // 初始化轮播状态
+        document.addEventListener('DOMContentLoaded', function() {
+            updateSlider();
+        });
+        
+        // 小红书模态框函数
+        function showXiaohongshuModal() {
+            document.getElementById('xiaohongshuModal').classList.remove('hidden');
+        }
+        
+        function closeXiaohongshuModal() {
+            document.getElementById('xiaohongshuModal').classList.add('hidden');
+        }
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
